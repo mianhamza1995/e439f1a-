@@ -1,0 +1,17 @@
+{
+  "name": "Hamza Waseem — Portfolio",
+  "short_name": "Hamza Waseem",
+  "description": "WordPress & Web Developer | Digital Marketing Professional",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050409",
+  "theme_color": "#050409",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="studio-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0711"/>
+      <stop offset=".55" stop-color="#110a1e"/>
+      <stop offset="1" stop-color="#08060d"/>
+    </linearGradient>
+    <radialGradient id="studio-glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="studio-text" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".6" stop-color="#d4c2ff"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="studio-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#4c1d95"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="750" fill="#07050b"/>
+  <rect width="1200" height="44" fill="#120d1a"/>
+  <circle cx="24" cy="22" r="5" fill="#45394f"/>
+  <circle cx="43" cy="22" r="5" fill="#45394f"/>
+  <circle cx="62" cy="22" r="5" fill="#45394f"/>
+  <rect x="88" y="12" width="390" height="20" rx="10" fill="#241b30"/>
+  <text x="103" y="26" fill="#a18eaf" font-family="Arial, Helvetica, sans-serif" font-size="10">studionorth.example</text>
+  <rect x="1010" y="12" width="160" height="20" rx="10" fill="#291d3a"/>
+  <text x="1030" y="26" fill="#c9a9f5" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="1.4">CONCEPT PREVIEW</text>
+
+  <rect y="44" width="1200" height="706" fill="url(#studio-bg)"/>
+  <circle cx="1030" cy="160" r="360" fill="url(#studio-glow)" opacity=".5"/>
+  <circle cx="568" cy="610" r="290" fill="url(#studio-glow)" opacity=".16"/>
+
+  <g opacity=".38" stroke="#ffffff" stroke-opacity=".055">
+    <path d="M0 154h1200M0 294h1200M0 434h1200M0 574h1200M0 714h1200"/>
+    <path d="M150 44v706M350 44v706M550 44v706M750 44v706M950 44v706M1150 44v706"/>
+  </g>
+
+  <text x="64" y="88" fill="#f4efff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="2.8">STUDIO/NORTH</text>
+  <g fill="#9788a8" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="1.2">
+    <text x="721" y="87">WORK</text>
+    <text x="784" y="87">SERVICES</text>
+    <text x="867" y="87">ABOUT</text>
+    <text x="933" y="87">NOTES</text>
+  </g>
+  <rect x="1012" y="69" width="124" height="30" rx="15" fill="#20142f" stroke="#5b3a7e"/>
+  <text x="1035" y="88" fill="#d9c7f7" font-family="Arial, Helvetica, sans-serif" font-size="8" letter-spacing="1.1">START A PROJECT</text>
+  <line x1="64" y1="113" x2="1136" y2="113" stroke="#ffffff" stroke-opacity=".09"/>
+
+  <rect x="64" y="147" width="166" height="27" rx="13.5" fill="#1d122b" stroke="#4a2f68"/>
+  <circle cx="81" cy="160.5" r="3.5" fill="#b875ff"/>
+  <text x="94" y="164" fill="#bca8d0" font-family="Arial, Helvetica, sans-serif" font-size="7.5" letter-spacing="1.1">DIGITAL STUDIO — 2026</text>
+
+  <text x="59" y="258" fill="url(#studio-text)" font-family="Georgia, 'Times New Roman', serif" font-size="82" letter-spacing="-2.5">Digital products</text>
+  <text x="59" y="335" fill="url(#studio-text)" font-family="Georgia, 'Times New Roman', serif" font-size="82" font-style="italic" letter-spacing="-2.5">with a pulse.</text>
+  <text x="64" y="379" fill="#9484a6" font-family="Arial, Helvetica, sans-serif" font-size="11.5">We design and build websites, brands and digital products for</text>
+  <text x="64" y="397" fill="#9484a6" font-family="Arial, Helvetica, sans-serif" font-size="11.5">ambitious teams who care how things feel — and how they work.</text>
+
+  <rect x="64" y="433" width="143" height="40" rx="20" fill="#8b5cf6"/>
+  <text x="91" y="458" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="8.5" letter-spacing="1.1">SEE OUR WORK</text>
+  <text x="229" y="458" fill="#aa95bd" font-family="Arial, Helvetica, sans-serif" font-size="8.5" letter-spacing="1.1">WHAT WE DO →</text>
+
+  <g>
+    <line x1="64" y1="522" x2="575" y2="522" stroke="#ffffff" stroke-opacity=".1"/>
+    <text x="64" y="549" fill="#7c6c8c" font-family="Arial, Helvetica, sans-serif" font-size="7.5" letter-spacing="1.6">CAPABILITIES</text>
+    <text x="64" y="578" fill="#ddd2ea" font-family="Arial, Helvetica, sans-serif" font-size="10">Strategy</text>
+    <text x="174" y="578" fill="#ddd2ea" font-family="Arial, Helvetica, sans-serif" font-size="10">Design</text>
+    <text x="268" y="578" fill="#ddd2ea" font-family="Arial, Helvetica, sans-serif" font-size="10">Development</text>
+    <text x="402" y="578" fill="#ddd2ea" font-family="Arial, Helvetica, sans-serif" font-size="10">Growth</text>
+    <text x="64" y="624" fill="#7c6c8c" font-family="Arial, Helvetica, sans-serif" font-size="7.5" letter-spacing="1.6">SELECTED STACK</text>
+    <rect x="64" y="645" width="70" height="25" rx="12.5" fill="#171021" stroke="#32243f"/>
+    <text x="80" y="661" fill="#b8a7c9" font-family="Arial, Helvetica, sans-serif" font-size="7.5">React</text>
+    <rect x="143" y="645" width="68" height="25" rx="12.5" fill="#171021" stroke="#32243f"/>
+    <text x="160" y="661" fill="#b8a7c9" font-family="Arial, Helvetica, sans-serif" font-size="7.5">Vite</text>
+    <rect x="220" y="645" width="86" height="25" rx="12.5" fill="#171021" stroke="#32243f"/>
+    <text x="238" y="661" fill="#b8a7c9" font-family="Arial, Helvetica, sans-serif" font-size="7.5">Motion</text>
+  </g>
+
+  <g transform="translate(656 164)">
+    <rect x="0" y="0" width="480" height="408" rx="24" fill="#0d0815" stroke="#4e326d" stroke-opacity=".7"/>
+    <rect x="1" y="1" width="478" height="36" rx="23" fill="#130c1e"/>
+    <circle cx="22" cy="18" r="4" fill="#4a345f"/>
+    <circle cx="36" cy="18" r="4" fill="#4a345f"/>
+    <circle cx="50" cy="18" r="4" fill="#4a345f"/>
+    <rect x="374" y="10" width="80" height="16" rx="8" fill="#1e132b"/>
+    <text x="392" y="21" fill="#8f7ba3" font-family="Arial, Helvetica, sans-serif" font-size="6.5" letter-spacing="1">LIVE PREVIEW</text>
+
+    <circle cx="240" cy="176" r="92" fill="url(#studio-glow)" opacity=".8"/>
+    <circle cx="240" cy="176" r="70" fill="none" stroke="#8b5cf6" stroke-opacity=".3"/>
+    <circle cx="240" cy="176" r="49" fill="none" stroke="#c4a8f7" stroke-opacity=".2"/>
+    <text x="42" y="82" fill="#7f6c91" font-family="Arial, Helvetica, sans-serif" font-size="7.5" letter-spacing="1.4">STUDIO NORTH — SYSTEM 01</text>
+    <text x="42" y="128" fill="#f4efff" font-family="Georgia, 'Times New Roman', serif" font-size="35" letter-spacing="-.8">Build once.</text>
+    <text x="42" y="160" fill="#bba5d5" font-family="Georgia, 'Times New Roman', serif" font-size="35" font-style="italic" letter-spacing="-.8">Move freely.</text>
+
+    <g transform="translate(42 228)">
+      <rect x="0" y="0" width="188" height="128" rx="13" fill="#140d1e" stroke="#2f203f"/>
+      <text x="16" y="24" fill="#7f6c91" font-family="Arial, Helvetica, sans-serif" font-size="6.5" letter-spacing="1.2">PAGE RHYTHM</text>
+      <rect x="16" y="38" width="86" height="6" rx="3" fill="#8b5cf6"/>
+      <rect x="16" y="52" width="140" height="6" rx="3" fill="#2a1b39"/>
+      <rect x="16" y="66" width="118" height="6" rx="3" fill="#2a1b39"/>
+      <rect x="16" y="88" width="52" height="22" rx="11" fill="#241531" stroke="#51326d"/>
+      <text x="29" y="102" fill="#b49fc8" font-family="Arial, Helvetica, sans-serif" font-size="6">EXPLORE</text>
+    </g>
+
+    <g transform="translate(246 228)">
+      <rect x="0" y="0" width="192" height="128" rx="13" fill="#140d1e" stroke="#2f203f"/>
+      <text x="16" y="24" fill="#7f6c91" font-family="Arial, Helvetica, sans-serif" font-size="6.5" letter-spacing="1.2">INTERACTION</text>
+      <rect x="16" y="38" width="160" height="1" fill="#2a1b39"/>
+      <rect x="16" y="55" width="160" height="1" fill="#2a1b39"/>
+      <rect x="16" y="72" width="160" height="1" fill="#2a1b39"/>
+      <rect x="16" y="89" width="160" height="1" fill="#2a1b39"/>
+      <rect x="16" y="38" width="1" height="52" fill="#2a1b39"/>
+      <rect x="70" y="38" width="1" height="52" fill="#2a1b39"/>
+      <rect x="124" y="38" width="1" height="52" fill="#2a1b39"/>
+      <path d="M16 85 70 64l54 8 52-21" fill="none" stroke="url(#studio-line)" stroke-linecap="round" stroke-width="2"/>
+      <circle cx="176" cy="51" r="3" fill="#c4a8f7"/>
+    </g>
+  </g>
+
+  <g transform="translate(1000 600)">
+    <circle cx="0" cy="0" r="54" fill="#170e22" stroke="#4a2f68"/>
+    <path d="M-12 -17v34l27-17-27-17Z" fill="#c4a8f7"/>
+  </g>
+  <text x="64" y="710" fill="#665672" font-family="Arial, Helvetica, sans-serif" font-size="7.5" letter-spacing="1.5">A REACT LANDING PAGE CONCEPT — DESIGNED FOR MOTION &amp; CLARITY</text>
+</svg>

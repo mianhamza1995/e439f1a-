@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="northline-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3ebe0"/>
+      <stop offset="1" stop-color="#e8dbc9"/>
+    </linearGradient>
+    <linearGradient id="northline-bag" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38231a"/>
+      <stop offset="1" stop-color="#24140f"/>
+    </linearGradient>
+    <linearGradient id="northline-bag2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9f5b36"/>
+      <stop offset="1" stop-color="#763d21"/>
+    </linearGradient>
+    <linearGradient id="northline-bag3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8c6a8"/>
+      <stop offset="1" stop-color="#b9a17e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="750" fill="#0e0c10"/>
+  <rect width="1200" height="44" fill="#1b1614"/>
+  <circle cx="24" cy="22" r="5" fill="#4f4643"/>
+  <circle cx="43" cy="22" r="5" fill="#4f4643"/>
+  <circle cx="62" cy="22" r="5" fill="#4f4643"/>
+  <rect x="88" y="12" width="390" height="20" rx="10" fill="#27201d"/>
+  <text x="103" y="26" fill="#9c8c84" font-family="Arial, Helvetica, sans-serif" font-size="10">northlinecoffee.example</text>
+  <rect x="1010" y="12" width="160" height="20" rx="10" fill="#2a211e"/>
+  <text x="1030" y="26" fill="#d3b8a7" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="1.4">CONCEPT PREVIEW</text>
+
+  <rect y="44" width="1200" height="706" fill="url(#northline-bg)"/>
+
+  <text x="64" y="88" fill="#2b1a12" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="3">NORTHLINE</text>
+  <text x="64" y="102" fill="#8f6f5d" font-family="Arial, Helvetica, sans-serif" font-size="7" letter-spacing="3.4">SPECIALTY COFFEE</text>
+  <g fill="#5b4134" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="1.2">
+    <text x="690" y="87">SHOP</text>
+    <text x="758" y="87">OUR STORY</text>
+    <text x="854" y="87">BREW GUIDES</text>
+    <text x="968" y="87">JOURNAL</text>
+  </g>
+  <circle cx="1090" cy="83" r="15" fill="#2b1a12"/>
+  <path d="M1084 83h12M1090 77v12" stroke="#f2e9dc" stroke-width="1"/>
+  <line x1="64" y1="118" x2="1136" y2="118" stroke="#cbb9a3"/>
+
+  <text x="64" y="169" fill="#8c6d59" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="2.1">SMALL BATCH — ROASTED WITH INTENT</text>
+  <text x="60" y="274" fill="#2a1a12" font-family="Georgia, 'Times New Roman', serif" font-size="78" letter-spacing="-2">Slow coffee.</text>
+  <text x="60" y="348" fill="#2a1a12" font-family="Georgia, 'Times New Roman', serif" font-size="78" font-style="italic" letter-spacing="-2">Bold character.</text>
+  <text x="65" y="392" fill="#745a4b" font-family="Arial, Helvetica, sans-serif" font-size="11.5">Seasonal beans, thoughtful roasts and a better</text>
+  <text x="65" y="410" fill="#745a4b" font-family="Arial, Helvetica, sans-serif" font-size="11.5">morning ritual — delivered to your door.</text>
+
+  <rect x="64" y="447" width="144" height="40" rx="20" fill="#2b1a12"/>
+  <text x="94" y="472" fill="#f3ebdf" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="1.3">SHOP COFFEE</text>
+  <text x="228" y="472" fill="#6d4f3d" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="1.1">OUR STORY →</text>
+
+  <g>
+    <rect x="70" y="535" width="250" height="1" fill="#c8b59e"/>
+    <text x="70" y="565" fill="#8c6d59" font-family="Arial, Helvetica, sans-serif" font-size="8" letter-spacing="1.7">THIS MONTH'S ROAST</text>
+    <text x="70" y="592" fill="#2a1a12" font-family="Georgia, 'Times New Roman', serif" font-size="24">Ethiopia — Guji</text>
+    <text x="70" y="612" fill="#745a4b" font-family="Arial, Helvetica, sans-serif" font-size="10">Floral. Bright. Peach. Honey.</text>
+    <text x="70" y="646" fill="#2a1a12" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">£16.00</text>
+  </g>
+
+  <g transform="translate(530 455)">
+    <rect x="0" y="0" width="176" height="219" rx="5" fill="#fbf7f0" stroke="#d8c9b7"/>
+    <rect x="12" y="12" width="152" height="195" rx="2" fill="#efe5d6"/>
+    <g transform="translate(48 30)">
+      <path d="M0 0h80v126c0 12-9 22-21 22H21c-12 0-21-10-21-22V0Z" fill="url(#northline-bag)"/>
+      <rect x="0" y="0" width="80" height="17" fill="#1b0f0b"/>
+      <text x="17" y="51" fill="#e6cbb9" font-family="Arial, Helvetica, sans-serif" font-size="7" letter-spacing="1.6">NORTHLINE</text>
+      <text x="19" y="72" fill="#fbf5ec" font-family="Georgia, 'Times New Roman', serif" font-size="11" font-style="italic">Guji</text>
+      <text x="17" y="85" fill="#b8907a" font-family="Arial, Helvetica, sans-serif" font-size="5.5" letter-spacing="1.1">ETHIOPIA</text>
+      <circle cx="40" cy="108" r="12" fill="none" stroke="#b8907a" stroke-width=".8"/>
+      <path d="M34 108c4-6 8-6 12 0-4 6-8 6-12 0Z" fill="#b8907a" opacity=".55"/>
+    </g>
+    <text x="20" y="199" fill="#2a1a12" font-family="Arial, Helvetica, sans-serif" font-size="8" letter-spacing="1">WHOLE BEAN</text>
+    <text x="136" y="199" fill="#2a1a12" font-family="Arial, Helvetica, sans-serif" font-size="8">250G</text>
+  </g>
+
+  <g transform="translate(748 430)">
+    <rect x="0" y="0" width="190" height="244" rx="5" fill="#fbf7f0" stroke="#d8c9b7"/>
+    <g transform="translate(52 28)">
+      <path d="M0 0h80v126c0 12-9 22-21 22H21c-12 0-21-10-21-22V0Z" fill="url(#northline-bag2)"/>
+      <rect x="0" y="0" width="80" height="17" fill="#552b16"/>
+      <text x="17" y="51" fill="#f4d5bd" font-family="Arial, Helvetica, sans-serif" font-size="7" letter-spacing="1.6">NORTHLINE</text>
+      <text x="16" y="72" fill="#fff5ea" font-family="Georgia, 'Times New Roman', serif" font-size="10" font-style="italic">House</text>
+      <text x="21" y="85" fill="#e8b191" font-family="Arial, Helvetica, sans-serif" font-size="5.5" letter-spacing="1.1">BLEND</text>
+      <circle cx="40" cy="108" r="12" fill="none" stroke="#edc3a8" stroke-width=".8"/>
+      <path d="M34 108c4-6 8-6 12 0-4 6-8 6-12 0Z" fill="#edc3a8" opacity=".55"/>
+    </g>
+    <text x="20" y="219" fill="#2a1a12" font-family="Arial, Helvetica, sans-serif" font-size="8" letter-spacing="1">WHOLE BEAN</text>
+    <text x="136" y="219" fill="#2a1a12" font-family="Arial, Helvetica, sans-serif" font-size="8">250G</text>
+  </g>
+
+  <g transform="translate(980 470)">
+    <rect x="0" y="0" width="150" height="190" rx="5" fill="#fbf7f0" stroke="#d8c9b7"/>
+    <g transform="translate(38 24)">
+      <path d="M0 0h72v112c0 11-8 19-19 19H19C8 131 0 123 0 112V0Z" fill="url(#northline-bag3)"/>
+      <rect x="0" y="0" width="72" height="15" fill="#9c8667"/>
+      <text x="14" y="46" fill="#38291b" font-family="Arial, Helvetica, sans-serif" font-size="6" letter-spacing="1.3">NORTHLINE</text>
+      <text x="13" y="64" fill="#2a1a12" font-family="Georgia, 'Times New Roman', serif" font-size="9" font-style="italic">Decaf</text>
+      <text x="19" y="76" fill="#79684f" font-family="Arial, Helvetica, sans-serif" font-size="5" letter-spacing="1">COLOMBIA</text>
+      <circle cx="36" cy="98" r="10" fill="none" stroke="#8f785a" stroke-width=".7"/>
+    </g>
+    <text x="16" y="174" fill="#2a1a12" font-family="Arial, Helvetica, sans-serif" font-size="7" letter-spacing=".8">WHOLE BEAN</text>
+  </g>
+
+  <rect y="666" width="1200" height="84" fill="#2b1a12"/>
+  <text x="64" y="703" fill="#e6cdb7" font-family="Arial, Helvetica, sans-serif" font-size="8" letter-spacing="1.5">FREE SHIPPING ON ORDERS OVER £30</text>
+  <text x="489" y="703" fill="#e6cdb7" font-family="Arial, Helvetica, sans-serif" font-size="8" letter-spacing="1.5">ROASTED WEEKLY IN SMALL BATCHES</text>
+  <text x="941" y="703" fill="#e6cdb7" font-family="Arial, Helvetica, sans-serif" font-size="8" letter-spacing="1.5">SHOP THE RANGE →</text>
+  <text x="64" y="729" fill="#987b68" font-family="Arial, Helvetica, sans-serif" font-size="7" letter-spacing="1.4">NORTHLINE COFFEE CO. — EST. 2024</text>
+</svg>

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bloom-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0f8f5"/>
+      <stop offset="1" stop-color="#deeee8"/>
+    </linearGradient>
+    <linearGradient id="bloom-shape" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f9c8b"/>
+      <stop offset="1" stop-color="#1b5d56"/>
+    </linearGradient>
+    <linearGradient id="bloom-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f6fbf9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="750" fill="#0c0f0e"/>
+  <rect width="1200" height="44" fill="#141b19"/>
+  <circle cx="24" cy="22" r="5" fill="#45504d"/>
+  <circle cx="43" cy="22" r="5" fill="#45504d"/>
+  <circle cx="62" cy="22" r="5" fill="#45504d"/>
+  <rect x="88" y="12" width="390" height="20" rx="10" fill="#202a27"/>
+  <text x="103" y="26" fill="#8ba19a" font-family="Arial, Helvetica, sans-serif" font-size="10">bloomdental.example</text>
+  <rect x="1010" y="12" width="160" height="20" rx="10" fill="#21302c"/>
+  <text x="1030" y="26" fill="#add2c7" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="1.4">CONCEPT PREVIEW</text>
+
+  <rect y="44" width="1200" height="706" fill="url(#bloom-bg)"/>
+
+  <g transform="translate(64 76)">
+    <circle cx="13" cy="13" r="13" fill="#175750"/>
+    <path d="M8 14c2-4 8-4 10 0M9 10h.01M17 10h.01" fill="none" stroke="#eaf5f1" stroke-linecap="round" stroke-width="1.5"/>
+    <text x="36" y="12" fill="#174c45" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">BLOOM</text>
+    <text x="36" y="24" fill="#71948b" font-family="Arial, Helvetica, sans-serif" font-size="6" letter-spacing="2.1">DENTAL STUDIO</text>
+  </g>
+  <g fill="#51746b" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="1.2">
+    <text x="640" y="86">ABOUT</text>
+    <text x="710" y="86">TREATMENTS</text>
+    <text x="811" y="86">OUR TEAM</text>
+    <text x="900" y="86">PATIENT INFO</text>
+  </g>
+  <rect x="1008" y="69" width="128" height="30" rx="15" fill="#175750"/>
+  <text x="1033" y="88" fill="#eff9f5" font-family="Arial, Helvetica, sans-serif" font-size="8" letter-spacing="1.1">BOOK A VISIT</text>
+  <line x1="64" y1="113" x2="1136" y2="113" stroke="#c8ded7"/>
+
+  <text x="64" y="168" fill="#5b8b80" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="2">A CALMER KIND OF DENTAL CARE</text>
+  <text x="61" y="252" fill="#123e39" font-family="Georgia, 'Times New Roman', serif" font-size="63" letter-spacing="-1.4">A healthier smile</text>
+  <text x="61" y="319" fill="#123e39" font-family="Georgia, 'Times New Roman', serif" font-size="63" letter-spacing="-1.4">starts here.</text>
+  <text x="65" y="361" fill="#55776f" font-family="Arial, Helvetica, sans-serif" font-size="11.5">Modern dentistry with a human touch. Clear advice,</text>
+  <text x="65" y="379" fill="#55776f" font-family="Arial, Helvetica, sans-serif" font-size="11.5">gentle care and appointments that respect your time.</text>
+
+  <rect x="64" y="416" width="166" height="41" rx="20.5" fill="#175750"/>
+  <text x="92" y="441" fill="#f3faf7" font-family="Arial, Helvetica, sans-serif" font-size="8.5" letter-spacing="1.1">BOOK AN APPOINTMENT</text>
+  <text x="250" y="441" fill="#51746b" font-family="Arial, Helvetica, sans-serif" font-size="8.5" letter-spacing="1.1">MEET THE TEAM →</text>
+
+  <g>
+    <line x1="64" y1="505" x2="590" y2="505" stroke="#c8ded7"/>
+    <text x="64" y="533" fill="#77988f" font-family="Arial, Helvetica, sans-serif" font-size="7.5" letter-spacing="1.7">FIND US ONLINE</text>
+    <rect x="64" y="550" width="526" height="94" rx="14" fill="#ffffff" stroke="#d3e6e0"/>
+    <circle cx="96" cy="586" r="17" fill="#e9f5f0"/>
+    <path d="M96 577c-5 0-9 4-9 9 0 7 9 13 9 13s9-6 9-13c0-5-4-9-9-9Zm0 12a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z" fill="#2c786b"/>
+    <text x="124" y="582" fill="#174c45" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">Bloom Dental Studio</text>
+    <text x="124" y="597" fill="#7c9a92" font-family="Arial, Helvetica, sans-serif" font-size="8">Your local clinic — Google Business Profile</text>
+    <rect x="406" y="573" width="164" height="26" rx="13" fill="#eff7f4"/>
+    <text x="423" y="590" fill="#477269" font-family="Arial, Helvetica, sans-serif" font-size="7.5" letter-spacing=".8">DIRECTIONS →</text>
+    <line x1="84" y1="615" x2="570" y2="615" stroke="#e0eeea"/>
+    <text x="84" y="632" fill="#7c9a92" font-family="Arial, Helvetica, sans-serif" font-size="7">Open Monday to Saturday · Easy online booking</text>
+  </g>
+
+  <g>
+    <path d="M650 113h486v545H650c-19 0-34-15-34-34V147c0-19 15-34 34-34Z" fill="#d3e8e0" opacity=".55"/>
+    <circle cx="926" cy="269" r="120" fill="url(#bloom-shape)" opacity=".95"/>
+    <circle cx="926" cy="269" r="92" fill="none" stroke="#c7e7de" stroke-width="1" opacity=".45"/>
+    <path d="M852 287c20 32 56 49 90 39 22-7 37-24 45-43" fill="none" stroke="#dff3ed" stroke-linecap="round" stroke-width="3" opacity=".8"/>
+
+    <g transform="translate(722 360)">
+      <rect x="0" y="0" width="408" height="278" rx="18" fill="url(#bloom-card)" stroke="#d1e4de"/>
+      <text x="28" y="36" fill="#174c45" font-family="Georgia, 'Times New Roman', serif" font-size="22">Request an appointment</text>
+      <text x="28" y="55" fill="#7c9a92" font-family="Arial, Helvetica, sans-serif" font-size="8">We will confirm your time by phone or email.</text>
+
+      <text x="28" y="85" fill="#66877f" font-family="Arial, Helvetica, sans-serif" font-size="7" letter-spacing="1.2">YOUR NAME</text>
+      <rect x="28" y="93" width="168" height="33" rx="7" fill="#f2f8f5" stroke="#dbeae5"/>
+      <text x="40" y="113" fill="#a5bab4" font-family="Arial, Helvetica, sans-serif" font-size="8">Full name</text>
+      <text x="214" y="85" fill="#66877f" font-family="Arial, Helvetica, sans-serif" font-size="7" letter-spacing="1.2">EMAIL</text>
+      <rect x="214" y="93" width="166" height="33" rx="7" fill="#f2f8f5" stroke="#dbeae5"/>
+      <text x="226" y="113" fill="#a5bab4" font-family="Arial, Helvetica, sans-serif" font-size="8">you@email.com</text>
+
+      <text x="28" y="150" fill="#66877f" font-family="Arial, Helvetica, sans-serif" font-size="7" letter-spacing="1.2">TREATMENT</text>
+      <rect x="28" y="158" width="352" height="33" rx="7" fill="#f2f8f5" stroke="#dbeae5"/>
+      <text x="40" y="178" fill="#a5bab4" font-family="Arial, Helvetica, sans-serif" font-size="8">Select a treatment</text>
+
+      <text x="28" y="214" fill="#66877f" font-family="Arial, Helvetica, sans-serif" font-size="7" letter-spacing="1.2">PREFERRED DAY</text>
+      <rect x="28" y="222" width="168" height="33" rx="7" fill="#f2f8f5" stroke="#dbeae5"/>
+      <text x="40" y="242" fill="#a5bab4" font-family="Arial, Helvetica, sans-serif" font-size="8">Choose a day</text>
+      <rect x="214" y="222" width="166" height="33" rx="8" fill="#175750"/>
+      <text x="249" y="242" fill="#f3faf7" font-family="Arial, Helvetica, sans-serif" font-size="8" letter-spacing="1">REQUEST TIME</text>
+    </g>
+  </g>
+
+  <rect y="676" width="1200" height="74" fill="#0f453f"/>
+  <text x="64" y="708" fill="#dfeee9" font-family="Arial, Helvetica, sans-serif" font-size="8" letter-spacing="1.5">GENTLE CARE</text>
+  <text x="284" y="708" fill="#dfeee9" font-family="Arial, Helvetica, sans-serif" font-size="8" letter-spacing="1.5">CLEAR PRICING</text>
+  <text x="505" y="708" fill="#dfeee9" font-family="Arial, Helvetica, sans-serif" font-size="8" letter-spacing="1.5">MODERN TECHNIQUES</text>
+  <text x="770" y="708" fill="#dfeee9" font-family="Arial, Helvetica, sans-serif" font-size="8" letter-spacing="1.5">EASY BOOKING</text>
+  <text x="1041" y="708" fill="#9ec8bd" font-family="Arial, Helvetica, sans-serif" font-size="7" letter-spacing="1.2">BLOOM DENTAL ©</text>
+  <text x="64" y="730" fill="#82b4a8" font-family="Arial, Helvetica, sans-serif" font-size="7" letter-spacing="1.3">A LOCAL SEO &amp; GOOGLE BUSINESS PROFILE CONCEPT</text>
+</svg>
